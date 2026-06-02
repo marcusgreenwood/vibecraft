@@ -1,0 +1,23 @@
+neoForge {
+    version = '21.1.59'
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        farmersdelight {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+dependencies {
+    implementation project(':core')
+    compileOnly 'maven.modrinth:farmers-delight:1.21.1-1.3.2'
+}

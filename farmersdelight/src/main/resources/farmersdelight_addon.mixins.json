@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.vibecraft.farmersdelight.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CookingPotBlockMixin",
+    "CookingPotBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

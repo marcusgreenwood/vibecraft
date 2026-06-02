@@ -1,0 +1,21 @@
+neoForge {
+    version = '21.1.59'
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        core {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+dependencies {
+}

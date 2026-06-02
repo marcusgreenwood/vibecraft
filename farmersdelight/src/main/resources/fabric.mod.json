@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "vibecraft_farmersdelight",
+  "version": "${version}",
+  "name": "Vibecraft Farmers Delight Addon",
+  "description": "Customized Cooking Pot mechanics for Farmers Delight on Vibecraft.",
+  "authors": [
+    "Vibecraft Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vibecraft.farmersdelight.FarmersDelightAddon"
+    ],
+    "client": [
+      "com.vibecraft.farmersdelight.FarmersDelightAddonClient"
+    ]
+  },
+  "mixins": [
+    "farmersdelight_addon.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*",
+    "farmersdelight": "*"
+  }
+}
