@@ -1,0 +1,24 @@
+neoForge {
+    version = '21.1.59'
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        addon {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+dependencies {
+    implementation project(":core")
+    implementation "com.cobblemon:neoforge:1.7.3+1.21.1"
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.22"
+}

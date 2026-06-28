@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="farmersdelight_addon"
+version="${version}"
+displayName="Vibecraft Farmer's Delight Addon"
+description="Farmer's Delight integration addon for Vibecraft."
+authors="Vibecraft Team"
+
+[[dependencies.farmersdelight_addon]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.farmersdelight_addon]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.farmersdelight_addon]]
+    modId="vibecraft"
+    type="required"
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "vibecraft",
+  "version": "${version}",
+  "name": "Vibecraft Core",
+  "description": "Premium Economy and Adventure System for Fabric.",
+  "authors": [
+    "Vibecraft Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vibecraft.Vibecraft"
+    ],
+    "client": [
+      "com.vibecraft.VibecraftClient"
+    ]
+  },
+  "mixins": [
+    "vibecraft.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*"
+  }
+}

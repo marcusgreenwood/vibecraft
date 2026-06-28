@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="vibecraft"
+version="${version}"
+displayName="Vibecraft Core"
+description="Premium Economy and Adventure System for NeoForge."
+authors="Vibecraft Team"
+
+[[dependencies.vibecraft]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.vibecraft]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,)"
+    ordering="NONE"
+    side="BOTH"

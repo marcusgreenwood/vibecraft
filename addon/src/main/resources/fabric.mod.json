@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "vibecraft_addon",
+  "version": "${version}",
+  "name": "Vibecraft Cobblemon Addon",
+  "description": "Elo Rating Matchmaking and Pokemon Pack Addon.",
+  "authors": [
+    "Vibecraft Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vibecraft.addon.CobbleAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*",
+    "vibecraft": "*",
+    "cobblemon": ">=1.7.3"
+  }
+}
